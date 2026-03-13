@@ -1,0 +1,16 @@
+# RealFlow Middleware V2
+
+## Deploy to Vercel
+
+1. Go to vercel.com
+2. Add New Project → Upload this folder
+3. Deploy — done
+
+## Files needed
+- api/index.js  (the serverless function)
+- vercel.json   (routing config)
+- package.json  (project info)
+
+## Test after deploy
+Visit: https://your-project.vercel.app/
+Should return: {"status":"RealFlow middleware running","version":"2.0"}
